@@ -1,0 +1,20 @@
+HANSIE PANSIE WEBSITE - ONLINE ZETTEN
+
+Alles wat nodig is staat in deze map:
+- index.html
+- style.css
+- cover.png
+- mop-laat.svg
+- mop-boek.svg
+- mop-wifi.svg
+
+Makkelijk online zetten met Netlify:
+1. Ga naar https://app.netlify.com/drop
+2. Pak dit ZIP-bestand uit.
+3. Sleep de HELE map 'HansiePansie_OnlineKlaar' naar Netlify.
+4. Wacht even.
+5. Je krijgt meteen een link naar je website.
+
+Belangrijk:
+Niet alleen index.html uploaden.
+Je moet de hele map uploaden, anders missen de afbeeldingen en kleuren.

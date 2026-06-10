@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="330" viewBox="0 0 500 330">
+<rect width="500" height="330" rx="25" fill="#b3e5fc"/>
+<rect x="30" y="30" width="440" height="270" rx="20" fill="#fffde7" stroke="#111" stroke-width="6"/>
+<ellipse cx="245" cy="185" rx="70" ry="85" fill="#f3f3f3" stroke="#111" stroke-width="6"/>
+<ellipse cx="205" cy="90" rx="28" ry="78" fill="#f3f3f3" stroke="#111" stroke-width="6"/>
+<ellipse cx="285" cy="90" rx="28" ry="78" fill="#f3f3f3" stroke="#111" stroke-width="6"/>
+<circle cx="220" cy="170" r="16" fill="#111"/>
+<circle cx="270" cy="170" r="16" fill="#111"/>
+<path d="M215 225 Q245 250 280 225" fill="none" stroke="#111" stroke-width="8"/>
+<path d="M75 75 Q150 25 215 80" fill="white" stroke="#111" stroke-width="5"/>
+<text x="88" y="72" font-family="Arial" font-size="23" font-weight="bold">Ik ben niet laat...</text>
+<text x="90" y="101" font-family="Arial" font-size="21">de klok is te vroeg!</text>
+</svg>
